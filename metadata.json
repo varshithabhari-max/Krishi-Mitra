@@ -1,0 +1,6 @@
+{
+  "name": "Krishi Mitra – Your Smart Farming Companion",
+  "description": "AI-powered smart farmer assistance platform providing multilingual farming guidance, crop recommendations, live weather updates, crop disease screening, Indian government schemes, and daily farming tips.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
